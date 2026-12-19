@@ -1,5 +1,7 @@
 # Launch Shots MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ajayesivan-launchshots-mcp-6f69b43f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ajayesivan-launchshots-mcp-6f69b43f)
+
 A remote MCP server that turns your app's screenshots into finished App Store
 and Google Play screenshot sets. Your coding agent uploads the app's real
 screens. [Launch Shots](https://www.launchshots.com) writes a headline for each
